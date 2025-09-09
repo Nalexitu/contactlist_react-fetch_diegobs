@@ -1,0 +1,52 @@
+.navbar{
+    background: linear-gradient(to bottom right,  #8e9eab, #eef2f3); 
+}
+
+
+.cardContainer{
+    width: 30%;
+    border-radius: 15px;
+    background: linear-gradient(to bottom right,  #8e9eab, #eef2f3); 
+}
+
+body{
+    background: #232526; 
+    background: -webkit-linear-gradient(to right, #414345, #232526);  
+    background: linear-gradient(to right, #485563 0%, #29323c  51%, #485563  100%)
+}
+
+.formContainer{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    border-radius: 15px;
+    background: linear-gradient(to bottom right,  #8e9eab, #eef2f3); 
+}
+
+button {
+    border: none;
+}
+
+.buttoncontainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-grad {background-image: linear-gradient(to right, #485563 0%, #29323c  51%, #485563  100%)}
+.btn-grad {
+    margin: 10px;
+    padding: 10px 40px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.6s;
+    background-size: 150% auto;
+    color: white;            
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+ }
+ .btn-grad:hover {
+    background-position: right center; 
+    color: #fff;
+    text-decoration: none;
+ }
